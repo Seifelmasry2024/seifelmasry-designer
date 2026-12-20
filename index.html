@@ -1,0 +1,864 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>SEIF ELMASRY | Graghic Designer</title>
+    <meta
+      name="description"
+      content="معرض أعمال مصمم جرافيك: بانرات إعلانية، كروت بيزنس، وتصميمات عبوات فواحات عطور."
+    />
+    <meta name="theme-color" content="#0d0d10" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="معرض أعمال | مصمم جرافيك" />
+    <meta
+      property="og:description"
+      content="بانرات إعلانية، كروت بيزنس، وتصميمات عبوات فواحات عطور."
+    />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23ff5a36'/%3E%3Cstop offset='1' stop-color='%23ffb23e'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Cpath d='M20 44V20h14a9 9 0 0 1 0 18H28' fill='none' stroke='%231a0d05' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#work">تخطّي إلى الأعمال</a>
+
+    <header class="site-header">
+      <nav class="container nav" aria-label="التنقل الرئيسي">
+        <a class="brand" href="#top" aria-label="الصفحة الرئيسية">
+          <span class="brand-mark" data-initial>أ</span>
+          <span data-cfg="name">اسمك هنا</span>
+        </a>
+        <div class="nav-links">
+          <a href="#work">الأعمال</a>
+          <a href="#services">الخدمات</a>
+          <a class="btn btn-primary btn-sm" href="#contact">تواصل معايا</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="top">
+      <!-- ===== Hero ===== -->
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="container hero-grid">
+          <div>
+            <p class="eyebrow"><span data-cfg="role">مصمم جرافيك</span></p>
+            <h1 id="hero-title">
+              بصمّم بانرات وهويات وعبوات
+              <span class="grad">بتفضل في الذاكرة.</span>
+            </h1>
+            <p class="hero-sub">
+              أنا <strong data-cfg="name">اسمك هنا</strong>. بشتغل على البانرات
+              الإعلانية، كروت البيزنس، وتصميمات العبوات. كل شغلة بتتبني على فكرة
+              واضحة وتفاصيل مدروسة عشان البراند بتاعك يبان بأحسن شكل.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#work">شوف الأعمال</a>
+              <a class="btn btn-ghost" href="#contact">ابدأ مشروعك</a>
+            </div>
+            <div class="stats">
+              <div class="stat"><b>12</b><span>تصميم في المعرض</span></div>
+              <div class="stat"><b>3</b><span>تخصصات</span></div>
+              <div class="stat"><b>100%</b><span>أفكار أصلية</span></div>
+            </div>
+          </div>
+
+          <div class="hero-visual" aria-hidden="true">
+            <div class="float float-a">
+              <img
+                src="assets/banners/banner-03-alrayhan.svg"
+                alt=""
+                width="1200"
+                height="500"
+              />
+            </div>
+            <div class="float float-b">
+              <img
+                src="assets/cards/card-03-studio-prism.svg"
+                alt=""
+                width="1200"
+                height="700"
+              />
+            </div>
+            <div class="float float-c">
+              <img
+                src="assets/diffusers/diffuser-02-lavender-dusk.svg"
+                alt=""
+                width="800"
+                height="1000"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== Works ===== -->
+      <section id="work" aria-labelledby="work-title">
+        <div class="container">
+          <div class="section-head reveal">
+            <p class="eyebrow">الأعمال</p>
+            <h2 id="work-title">مختارات من شغلي</h2>
+            <p>اضغط على أي تصميم لمشاهدته بحجم كبير. تقدر تفلتر حسب النوع.</p>
+          </div>
+
+          <div class="filters" role="group" aria-label="فلترة الأعمال">
+            <button
+              type="button"
+              class="chip"
+              data-filter="all"
+              aria-pressed="true"
+            >
+              الكل <small>12</small>
+            </button>
+            <button
+              type="button"
+              class="chip"
+              data-filter="banners"
+              aria-pressed="false"
+            >
+              بانرات <small>4</small>
+            </button>
+            <button
+              type="button"
+              class="chip"
+              data-filter="cards"
+              aria-pressed="false"
+            >
+              كروت بيزنس <small>4</small>
+            </button>
+            <button
+              type="button"
+              class="chip"
+              data-filter="diffusers"
+              aria-pressed="false"
+            >
+              فواحات عطور <small>4</small>
+            </button>
+          </div>
+
+          <ul class="works" id="works">
+            <li
+              class="work banner"
+              data-cat="banners"
+              data-title="Noir Atelier — تخفيضات الشتاء"
+              data-desc="بانر ترويجي لموسم التخفيضات: تدرجات داكنة مع لمسات ذهبية وخطوط رفيعة لإحساس فاخر."
+              data-note="ملف فيكتور"
+              data-dim="1200 × 500 px"
+            >
+              <button
+                type="button"
+                class="work-btn"
+                aria-label="عرض التصميم: Noir Atelier — تخفيضات الشتاء"
+              >
+                <img
+                  src="assets/banners/banner-01-noir-atelier.svg"
+                  alt="بانر تخفيضات الشتاء لبراند أزياء فاخر بخلفية داكنة وتفاصيل ذهبية"
+                  width="1200"
+                  height="500"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <span class="work-zoom"
+                  ><svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <circle cx="11" cy="11" r="7" />
+                    <path d="M21 21l-4.3-4.3M11 8v6M8 11h6" /></svg
+                ></span>
+                <span class="work-info"
+                  ><span class="work-cat">بانر إعلاني</span
+                  ><strong>Noir Atelier — تخفيضات الشتاء</strong></span
+                >
+              </button>
+            </li>
+            <li
+              class="work banner"
+              data-cat="banners"
+              data-title="Pulse X — إطلاق منتج"
+              data-desc="بانر لإطلاق سماعات لاسلكية بألوان نيون وموجات صوتية تعطي إحساس الحركة والتقنية."
+              data-note="ملف فيكتور"
+              data-dim="1200 × 500 px"
+            >
+              <button
+                type="button"
+                class="work-btn"
+                aria-label="عرض التصميم: Pulse X — إطلاق منتج"
+              >
+                <img
+                  src="assets/banners/banner-02-pulse-x.svg"
+                  alt="بانر إطلاق سماعات لاسلكية Pulse X بألوان نيون وموجات صوتية"
+                  width="1200"
+                  height="500"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <span class="work-zoom"
+                  ><svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <circle cx="11" cy="11" r="7" />
+                    <path d="M21 21l-4.3-4.3M11 8v6M8 11h6" /></svg
+                ></span>
+                <span class="work-info"
+                  ><span class="work-cat">بانر إعلاني</span
+                  ><strong>Pulse X — إطلاق منتج</strong></span
+                >
+              </button>
+            </li>
+            <li
+              class="work banner"
+              data-cat="banners"
+              data-title="مطعم الريحان — عرض الطلب الأول"
+              data-desc="بانر لمطعم بطابع شرقي: زخارف إسلامية هادئة في الخلفية وطبق مشويات كعنصر أساسي وخط عربي واضح."
+              data-note="ملف فيكتور"
+              data-dim="1200 × 500 px"
+            >
+              <button
+                type="button"
+                class="work-btn"
+                aria-label="عرض التصميم: مطعم الريحان — عرض الطلب الأول"
+              >
+                <img
+                  src="assets/banners/banner-03-alrayhan.svg"
+                  alt="بانر عرض لمطعم مشويات شرقي بخلفية حمراء وزخارف إسلامية"
+                  width="1200"
+                  height="500"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <span class="work-zoom"
+                  ><svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <circle cx="11" cy="11" r="7" />
+                    <path d="M21 21l-4.3-4.3M11 8v6M8 11h6" /></svg
+                ></span>
+                <span class="work-info"
+                  ><span class="work-cat">بانر إعلاني</span
+                  ><strong>مطعم الريحان — عرض الطلب الأول</strong></span
+                >
+              </button>
+            </li>
+            <li
+              class="work banner"
+              data-cat="banners"
+              data-title="IronForm Gym — No Excuses"
+              data-desc="بانر جريء لنادي رياضي: تباين عالٍ بين الأسود والأخضر الليموني وخطوط مائلة تعطي طاقة وحركة."
+              data-note="ملف فيكتور"
+              data-dim="1200 × 500 px"
+            >
+              <button
+                type="button"
+                class="work-btn"
+                aria-label="عرض التصميم: IronForm Gym — No Excuses"
+              >
+                <img
+                  src="assets/banners/banner-04-ironform-gym.svg"
+                  alt="بانر جيم IronForm بالأسود والأخضر الليموني مع دامبل"
+                  width="1200"
+                  height="500"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <span class="work-zoom"
+                  ><svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <circle cx="11" cy="11" r="7" />
+                    <path d="M21 21l-4.3-4.3M11 8v6M8 11h6" /></svg
+                ></span>
+                <span class="work-info"
+                  ><span class="work-cat">بانر إعلاني</span
+                  ><strong>IronForm Gym — No Excuses</strong></span
+                >
+              </button>
+            </li>
+            <li
+              class="work card"
+              data-cat="cards"
+              data-title="Rizk &amp; Co — مهندس معماري"
+              data-desc="كارت مينيمال بمساحات بيضاء واسعة وشعار هندسي بلمسة نحاسية. وجه فاتح وآخر داكن."
+              data-note="وجهان (أمامي وخلفي)"
+              data-dim="3.5 × 2 in"
+            >
+              <button
+                type="button"
+                class="work-btn"
+                aria-label="عرض التصميم: Rizk &amp; Co — مهندس معماري"
+              >
+                <img
+                  src="assets/cards/card-01-rizk-architect.svg"
+                  alt="كارت بيزنس مينيمال لمهندس معماري بوجهين أبيض وأسود مع لمسة نحاسية"
+                  width="1200"
+                  height="700"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <span class="work-zoom"
+                  ><svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <circle cx="11" cy="11" r="7" />
+                    <path d="M21 21l-4.3-4.3M11 8v6M8 11h6" /></svg
+                ></span>
+                <span class="work-info"
+                  ><span class="work-cat">كارت بيزنس</span
+                  ><strong>Rizk &amp; Co — مهندس معماري</strong></span
+                >
+              </button>
+            </li>
+            <li
+              class="work card"
+              data-cat="cards"
+              data-title="Maison Dahab — مجوهرات"
+              data-desc="كارت فاخر لدار مجوهرات: خلفية سوداء، إطارات ذهبية رفيعة، مونوغرام وزخارف في الأركان."
+              data-note="وجهان (أمامي وخلفي)"
+              data-dim="3.5 × 2 in"
+            >
+              <button
+                type="button"
+                class="work-btn"
+                aria-label="عرض التصميم: Maison Dahab — مجوهرات"
+              >
+                <img
+                  src="assets/cards/card-02-maison-dahab.svg"
+                  alt="كارت بيزنس فاخر أسود وذهبي لدار مجوهرات مع مونوغرام"
+                  width="1200"
+                  height="700"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <span class="work-zoom"
+                  ><svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <circle cx="11" cy="11" r="7" />
+                    <path d="M21 21l-4.3-4.3M11 8v6M8 11h6" /></svg
+                ></span>
+                <span class="work-info"
+                  ><span class="work-cat">كارت بيزنس</span
+                  ><strong>Maison Dahab — مجوهرات</strong></span
+                >
+              </button>
+            </li>
+            <li
+              class="work card"
+              data-cat="cards"
+              data-title="Studio Prism — مصوّر"
+              data-desc="كارت إبداعي بأشكال هندسية وألوان مبهجة مستوحى من فكرة المنشور الضوئي (Prism)."
+              data-note="وجهان (أمامي وخلفي)"
+              data-dim="3.5 × 2 in"
+            >
+              <button
+                type="button"
+                class="work-btn"
+                aria-label="عرض التصميم: Studio Prism — مصوّر"
+              >
+                <img
+                  src="assets/cards/card-03-studio-prism.svg"
+                  alt="كارت بيزنس ملون بأشكال هندسية لمصور فوتوغرافي"
+                  width="1200"
+                  height="700"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <span class="work-zoom"
+                  ><svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <circle cx="11" cy="11" r="7" />
+                    <path d="M21 21l-4.3-4.3M11 8v6M8 11h6" /></svg
+                ></span>
+                <span class="work-info"
+                  ><span class="work-cat">كارت بيزنس</span
+                  ><strong>Studio Prism — مصوّر</strong></span
+                >
+              </button>
+            </li>
+            <li
+              class="work card"
+              data-cat="cards"
+              data-title="عيادة ابتسامة — أسنان"
+              data-desc="كارت عربي لعيادة أسنان: أخضر داكن وذهبي مع نمط هندسي إسلامي وأيقونة سن بسيطة."
+              data-note="وجهان (أمامي وخلفي)"
+              data-dim="3.5 × 2 in"
+            >
+              <button
+                type="button"
+                class="work-btn"
+                aria-label="عرض التصميم: عيادة ابتسامة — أسنان"
+              >
+                <img
+                  src="assets/cards/card-04-clinic-smile.svg"
+                  alt="كارت بيزنس عربي لعيادة أسنان بالأخضر الداكن والذهبي"
+                  width="1200"
+                  height="700"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <span class="work-zoom"
+                  ><svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <circle cx="11" cy="11" r="7" />
+                    <path d="M21 21l-4.3-4.3M11 8v6M8 11h6" /></svg
+                ></span>
+                <span class="work-info"
+                  ><span class="work-cat">كارت بيزنس</span
+                  ><strong>عيادة ابتسامة — أسنان</strong></span
+                >
+              </button>
+            </li>
+            <li
+              class="work diffuser"
+              data-cat="diffusers"
+              data-title="Oud Mist — عود"
+              data-desc="فواحة بزجاجة كهرمانية مستديرة وعلبة سوداء بتفاصيل ذهبية. جو دافئ وفاخر لعطر العود."
+              data-note="ملف فيكتور"
+              data-dim="800 × 1000 px"
+            >
+              <button
+                type="button"
+                class="work-btn"
+                aria-label="عرض التصميم: Oud Mist — عود"
+              >
+                <img
+                  src="assets/diffusers/diffuser-01-oud-mist.svg"
+                  alt="تصميم فواحة عطر Oud Mist بزجاجة كهرمانية مستديرة وعلبة هدايا سوداء"
+                  width="800"
+                  height="1000"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <span class="work-zoom"
+                  ><svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <circle cx="11" cy="11" r="7" />
+                    <path d="M21 21l-4.3-4.3M11 8v6M8 11h6" /></svg
+                ></span>
+                <span class="work-info"
+                  ><span class="work-cat">فواحة عطر</span
+                  ><strong>Oud Mist — عود</strong></span
+                >
+              </button>
+            </li>
+            <li
+              class="work diffuser"
+              data-cat="diffusers"
+              data-title="Lavender Dusk — لافندر"
+              data-desc="زجاجة أسطوانية مصنفرة بدرجات البنفسجي الهادئ مع ملصق مينيمال وعلبة بنفسجية."
+              data-note="ملف فيكتور"
+              data-dim="800 × 1000 px"
+            >
+              <button
+                type="button"
+                class="work-btn"
+                aria-label="عرض التصميم: Lavender Dusk — لافندر"
+              >
+                <img
+                  src="assets/diffusers/diffuser-02-lavender-dusk.svg"
+                  alt="تصميم فواحة Lavender Dusk بزجاجة مصنفرة طويلة وعلبة بنفسجية"
+                  width="800"
+                  height="1000"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <span class="work-zoom"
+                  ><svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <circle cx="11" cy="11" r="7" />
+                    <path d="M21 21l-4.3-4.3M11 8v6M8 11h6" /></svg
+                ></span>
+                <span class="work-info"
+                  ><span class="work-cat">فواحة عطر</span
+                  ><strong>Lavender Dusk — لافندر</strong></span
+                >
+              </button>
+            </li>
+            <li
+              class="work diffuser"
+              data-cat="diffusers"
+              data-title="Citrus Bloom — حمضيات"
+              data-desc="زجاجة مربعة شفافة مع سائل برتقالي وشرائح حمضيات. ألوان منعشة وحيوية لعطر الصيف."
+              data-note="ملف فيكتور"
+              data-dim="800 × 1000 px"
+            >
+              <button
+                type="button"
+                class="work-btn"
+                aria-label="عرض التصميم: Citrus Bloom — حمضيات"
+              >
+                <img
+                  src="assets/diffusers/diffuser-03-citrus-bloom.svg"
+                  alt="تصميم فواحة Citrus Bloom بزجاجة مربعة وشرائح برتقال"
+                  width="800"
+                  height="1000"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <span class="work-zoom"
+                  ><svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <circle cx="11" cy="11" r="7" />
+                    <path d="M21 21l-4.3-4.3M11 8v6M8 11h6" /></svg
+                ></span>
+                <span class="work-info"
+                  ><span class="work-cat">فواحة عطر</span
+                  ><strong>Citrus Bloom — حمضيات</strong></span
+                >
+              </button>
+            </li>
+            <li
+              class="work diffuser"
+              data-cat="diffusers"
+              data-title="Rose Noir — وردة سوداء"
+              data-desc="فازة سيراميك سوداء مطفية بخط روز جولد، مع ورود وعيدان سوداء. تصميم رومانسي وغامق."
+              data-note="ملف فيكتور"
+              data-dim="800 × 1000 px"
+            >
+              <button
+                type="button"
+                class="work-btn"
+                aria-label="عرض التصميم: Rose Noir — وردة سوداء"
+              >
+                <img
+                  src="assets/diffusers/diffuser-04-rose-noir.svg"
+                  alt="تصميم فواحة Rose Noir بفازة سيراميك سوداء وورود حمراء"
+                  width="800"
+                  height="1000"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <span class="work-zoom"
+                  ><svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <circle cx="11" cy="11" r="7" />
+                    <path d="M21 21l-4.3-4.3M11 8v6M8 11h6" /></svg
+                ></span>
+                <span class="work-info"
+                  ><span class="work-cat">فواحة عطر</span
+                  ><strong>Rose Noir — وردة سوداء</strong></span
+                >
+              </button>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- ===== Services ===== -->
+      <section id="services" class="services" aria-labelledby="services-title">
+        <div class="container">
+          <div class="section-head reveal">
+            <p class="eyebrow">الخدمات</p>
+            <h2 id="services-title">إزاي ممكن أساعدك؟</h2>
+            <p>تصميم واضح، متوازن، ومناسب لهوية البراند بتاعك وجمهورك.</p>
+          </div>
+          <div class="service-grid">
+            <article class="service reveal">
+              <div class="service-icon">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <rect x="3" y="5" width="18" height="14" rx="2" />
+                  <circle cx="8.5" cy="10" r="1.5" />
+                  <path d="M21 16l-5-5-8 8" />
+                </svg>
+              </div>
+              <h3>بانرات وإعلانات</h3>
+              <p>
+                بانرات للسوشيال ميديا والمواقع والحملات، بتركيز على الرسالة والـ
+                call to action.
+              </p>
+            </article>
+            <article class="service reveal">
+              <div class="service-icon">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <rect x="2.5" y="5" width="19" height="14" rx="2" />
+                  <path d="M6.5 10h5M6.5 14h8M17 9.5h.01" />
+                </svg>
+              </div>
+              <h3>كروت بيزنس وهوية</h3>
+              <p>
+                كروت بتعبّر عن شخصيتك المهنية، من المينيمال للفاخر، بالعربي
+                والإنجليزي.
+              </p>
+            </article>
+            <article class="service reveal">
+              <div class="service-icon">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M10 2h4v3l1.5 2.5A5 5 0 0 1 17 10v9a3 3 0 0 1-3 3h-4a3 3 0 0 1-3-3v-9a5 5 0 0 1 1.5-2.5L10 5z"
+                  />
+                  <path d="M7 13h10" />
+                </svg>
+              </div>
+              <h3>عبوات وتغليف</h3>
+              <p>
+                تصميم ملصقات وعلب لمنتجات العطور والفواحات، بتفاصيل تخلي المنتج
+                يلفت الانتباه على الرف.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== Contact ===== -->
+      <section id="contact" aria-labelledby="contact-title">
+        <div class="container">
+          <div class="contact-box reveal">
+            <h2 id="contact-title">
+              عندك مشروع؟ <span class="grad">خلّينا نتكلم.</span>
+            </h2>
+            <p>
+              ابعتلي فكرتك وهرد عليك في أقرب وقت بتصور مبدئي وتفاصيل التنفيذ.
+            </p>
+            <div class="contact-actions">
+              <a class="btn btn-primary" data-link="whatsapp" href="#contact"
+                ><svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M20 11.5a8 8 0 0 1-11.9 7L4 20l1.5-4A8 8 0 1 1 20 11.5z"
+                  />
+                  <path
+                    d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1-1.5-2-1-.8.8c-.8-.4-1.5-1.1-1.9-1.9l.8-.8-1-2z"
+                  /></svg
+                >واتساب</a
+              >
+              <a class="btn btn-ghost" data-link="email" href="#contact"
+                ><svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <rect x="3" y="5" width="18" height="14" rx="2" />
+                  <path d="M3 7l9 6 9-6" /></svg
+                >إيميل</a
+              >
+              <a class="btn btn-ghost" data-link="behance" href="#contact"
+                ><svg viewBox="0 0 24 24" aria-hidden="true">
+                  <text
+                    x="12"
+                    y="16.5"
+                    text-anchor="middle"
+                    font-size="12"
+                    font-weight="800"
+                    fill="currentColor"
+                    font-family="Arial, sans-serif"
+                  >
+                    Bē
+                  </text></svg
+                >Behance</a
+              >
+              <a class="btn btn-ghost" data-link="instagram" href="#contact"
+                ><svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <rect x="3" y="3" width="18" height="18" rx="5" />
+                  <circle cx="12" cy="12" r="4" />
+                  <circle cx="17.3" cy="6.7" r=".6" fill="currentColor" /></svg
+                >Instagram</a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>
+          © <span data-year>2026</span> <span data-cfg="name">اسمك هنا</span>.
+          جميع الحقوق محفوظة.
+        </p>
+        <p>الأسماء التجارية في التصميمات خيالية ولأغراض العرض فقط.</p>
+      </div>
+    </footer>
+
+    <!-- ===== Lightbox ===== -->
+    <div
+      class="lightbox"
+      id="lightbox"
+      role="dialog"
+      aria-modal="true"
+      aria-label="عرض التصميم"
+      hidden
+    >
+      <span class="lb-count" dir="ltr" aria-live="polite"></span>
+      <button type="button" class="lb-btn lb-close" aria-label="إغلاق">
+        <svg
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          aria-hidden="true"
+        >
+          <path d="M6 6l12 12M18 6L6 18" />
+        </svg>
+      </button>
+      <button type="button" class="lb-btn lb-prev" aria-label="التصميم السابق">
+        <svg
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          aria-hidden="true"
+        >
+          <path d="M9 6l6 6-6 6" />
+        </svg>
+      </button>
+      <button type="button" class="lb-btn lb-next" aria-label="التصميم التالي">
+        <svg
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          aria-hidden="true"
+        >
+          <path d="M9 6l6 6-6 6" transform="scale(-1 1) translate(-24 0)" />
+        </svg>
+      </button>
+      <figure class="lb-figure">
+        <img class="lb-img" alt="" />
+        <figcaption class="lb-caption">
+          <h3 class="lb-title"></h3>
+          <p class="lb-desc"></p>
+          <div class="lb-meta">
+            <span class="lb-note"></span><bdi class="lb-dim" dir="ltr"></bdi
+            ><a class="lb-open" href="#" target="_blank" rel="noopener"
+              >فتح الملف الأصلي</a
+            >
+          </div>
+        </figcaption>
+      </figure>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

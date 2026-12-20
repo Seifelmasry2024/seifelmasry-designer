@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" width="1200" height="700" role="img" aria-label="كارت بيزنس مهندس معماري - Rizk &amp; Co.">
+  <defs>
+    <filter id="sh" x="-20%" y="-20%" width="140%" height="160%"><feGaussianBlur stdDeviation="16"/></filter>
+    <linearGradient id="copper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#eaa670"/>
+      <stop offset="1" stop-color="#ae622d"/>
+    </linearGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M30 0H0V30" fill="none" stroke="#000" stroke-opacity=".045"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="700" fill="#e7e3dc"/>
+  <rect width="1200" height="700" fill="url(#grid)"/>
+
+  <!-- FRONT -->
+  <rect x="80" y="86" width="520" height="300" rx="6" fill="#000" opacity=".3" filter="url(#sh)"/>
+  <g transform="translate(70 60)">
+    <rect width="520" height="300" rx="6" fill="#fbfaf7"/>
+    <!-- logo -->
+    <g transform="translate(44 40)" fill="none" stroke="url(#copper)" stroke-width="3">
+      <rect width="36" height="36"/>
+      <rect x="11" y="11" width="36" height="36" opacity=".9"/>
+    </g>
+    <text x="104" y="76" font-family="Arial, Helvetica, sans-serif" font-size="13" letter-spacing="5" fill="#1d1d1d">RIZK &amp; CO.</text>
+    <text x="104" y="92" font-family="Arial, Helvetica, sans-serif" font-size="8.5" letter-spacing="3.5" fill="#8a8a8a">ARCHITECTURE STUDIO</text>
+
+    <text x="44" y="184" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="300" letter-spacing="7" fill="#1d1d1d">ADAM RIZK</text>
+    <text x="45" y="208" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="4.5" fill="#b0642f">INTERIOR ARCHITECT</text>
+    <line x1="44" y1="228" x2="476" y2="228" stroke="#1d1d1d" stroke-opacity=".14"/>
+
+    <g font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#444">
+      <text x="44" y="255">+20 100 000 0000</text>
+      <text x="44" y="274">hello@rizkandco.example</text>
+      <text x="476" y="255" text-anchor="end">www.rizkandco.example</text>
+      <text x="476" y="274" text-anchor="end">Cairo, Egypt</text>
+    </g>
+  </g>
+
+  <!-- BACK -->
+  <rect x="640" y="366" width="520" height="300" rx="6" fill="#000" opacity=".4" filter="url(#sh)"/>
+  <g transform="translate(610 340)">
+    <rect width="520" height="300" rx="6" fill="#1c1c1c"/>
+    <rect x="16" y="16" width="488" height="268" fill="none" stroke="url(#copper)" stroke-opacity=".45" stroke-width="1"/>
+    <g transform="translate(212 78) scale(1.6)" fill="none" stroke="url(#copper)" stroke-width="2.4">
+      <rect width="36" height="36"/>
+      <rect x="11" y="11" width="36" height="36" opacity=".9"/>
+    </g>
+    <text x="260" y="226" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" letter-spacing="10" fill="#f3efe7">RIZK &amp; CO.</text>
+    <text x="260" y="250" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9.5" letter-spacing="5" fill="#b0642f">ARCHITECTURE  •  INTERIORS  •  DETAIL</text>
+  </g>
+</svg>

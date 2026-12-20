@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" width="1200" height="700" role="img" aria-label="كارت بيزنس إبداعي - Studio Prism">
+  <defs>
+    <filter id="sh" x="-20%" y="-20%" width="140%" height="160%"><feGaussianBlur stdDeviation="16"/></filter>
+    <clipPath id="clipF"><rect width="520" height="300" rx="6"/></clipPath>
+    <clipPath id="clipB"><rect width="520" height="300" rx="6"/></clipPath>
+    <linearGradient id="rainbow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ff5a5f"/>
+      <stop offset=".35" stop-color="#ffc700"/>
+      <stop offset=".7" stop-color="#00b3a4"/>
+      <stop offset="1" stop-color="#6b5bff"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="700" fill="#eef0f6"/>
+  <circle cx="1080" cy="90" r="200" fill="#ffc700" opacity=".12"/>
+  <circle cx="90" cy="640" r="220" fill="#6b5bff" opacity=".1"/>
+
+  <!-- FRONT -->
+  <rect x="80" y="88" width="520" height="300" rx="6" fill="#1b1750" opacity=".28" filter="url(#sh)"/>
+  <g transform="translate(70 60)">
+    <rect width="520" height="300" rx="6" fill="#ffffff"/>
+    <g clip-path="url(#clipF)">
+      <circle cx="455" cy="62" r="92" fill="#ffc700"/>
+      <polygon points="330,300 520,110 520,300" fill="#00b3a4"/>
+      <polygon points="400,0 520,0 520,120" fill="#ff5a5f"/>
+      <circle cx="372" cy="176" r="30" fill="#6b5bff"/>
+      <circle cx="372" cy="176" r="30" fill="none" stroke="#fff" stroke-width="3" stroke-opacity=".6" stroke-dasharray="4 5" transform="scale(1.35) translate(-100 -47)"/>
+      <path d="M300 0 A120 120 0 0 0 420 120" fill="none" stroke="#1b1750" stroke-width="2" opacity=".8"/>
+    </g>
+    <!-- logo -->
+    <g transform="translate(40 38)">
+      <polygon points="14,0 28,24 0,24" fill="none" stroke="#1b1750" stroke-width="2.6" stroke-linejoin="round"/>
+      <line x1="14" y1="0" x2="14" y2="24" stroke="#ff5a5f" stroke-width="2.6"/>
+    </g>
+    <text x="80" y="58" font-family="'Arial Black', Arial, sans-serif" font-size="15" font-weight="900" letter-spacing="4" fill="#1b1750">PRISM</text>
+
+    <text x="40" y="168" font-family="Arial, Helvetica, sans-serif" font-size="36" font-weight="bold" fill="#1b1750">Karim Adel</text>
+    <text x="41" y="192" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#6b6b88">Photographer &amp; Visual Storyteller</text>
+    <rect x="41" y="208" width="46" height="4" rx="2" fill="url(#rainbow)"/>
+    <g font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#3b3b5c">
+      <text x="41" y="244">+20 122 000 0000</text>
+      <text x="41" y="263">karim@studioprism.example</text>
+      <text x="41" y="282">@studioprism</text>
+    </g>
+  </g>
+
+  <!-- BACK -->
+  <rect x="640" y="368" width="520" height="300" rx="6" fill="#1b1750" opacity=".38" filter="url(#sh)"/>
+  <g transform="translate(610 340)">
+    <rect width="520" height="300" rx="6" fill="#2b2678"/>
+    <g clip-path="url(#clipB)">
+      <circle cx="90" cy="60" r="130" fill="#ff5a5f" opacity=".9"/>
+      <circle cx="170" cy="260" r="120" fill="#ffc700" opacity=".9"/>
+      <circle cx="450" cy="80" r="110" fill="#00b3a4" opacity=".9"/>
+      <circle cx="420" cy="290" r="90" fill="#6b5bff" opacity=".9"/>
+    </g>
+    <rect x="40" y="50" width="440" height="200" rx="12" fill="#2b2678" opacity=".94"/>
+    <!-- center logo -->
+    <g transform="translate(260 112)">
+      <polygon points="0,-40 40,28 -40,28" fill="none" stroke="#fff" stroke-width="4" stroke-linejoin="round"/>
+      <line x1="-62" y1="6" x2="-10" y2="6" stroke="#fff" stroke-width="3"/>
+      <g stroke-width="3" stroke-linecap="round">
+        <line x1="14" y1="4" x2="70" y2="-8" stroke="#ff5a5f"/>
+        <line x1="16" y1="10" x2="72" y2="8" stroke="#ffc700"/>
+        <line x1="16" y1="16" x2="70" y2="24" stroke="#00e0c6"/>
+      </g>
+    </g>
+    <text x="260" y="198" text-anchor="middle" font-family="'Arial Black', Arial, sans-serif" font-size="30" font-weight="900" letter-spacing="8" fill="#fff">STUDIO PRISM</text>
+    <text x="260" y="226" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" letter-spacing="5" fill="#e9e6ff">PHOTOGRAPHY  •  VIDEO  •  BRANDING</text>
+  </g>
+</svg>

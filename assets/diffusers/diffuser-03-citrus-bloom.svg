@@ -1,0 +1,178 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000" role="img" aria-label="تصميم فواحة عطر - Citrus Bloom">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff9a2e"/><stop offset=".6" stop-color="#ffbf3c"/><stop offset="1" stop-color="#ffe066"/></linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff6cf" stop-opacity=".95"/><stop offset="1" stop-color="#ffe08a" stop-opacity=".95"/></linearGradient>
+    <linearGradient id="juice" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffc73a"/><stop offset="1" stop-color="#ff8a00"/></linearGradient>
+    <filter id="blur"><feGaussianBlur stdDeviation="9"/></filter>
+  </defs>
+
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <g opacity=".5">
+    <circle cx="660" cy="250" r="190" fill="#f08a12"/>
+    <circle cx="660" cy="250" r="176.7" fill="#fff2cc"/>
+    <path d="M676.5 254.4 L816.1 291.5 A161.5 161.5 0 0 1 768.0 370.1 L671.4 262.7 Z" fill="#ffb02e"/>
+    <line x1="708.6" y1="279.7" x2="773.5" y2="319.4" stroke="#fff" stroke-opacity=".35" stroke-width="4.8" stroke-linecap="round"/>
+    <path d="M669.8 264.0 L752.9 382.1 A161.5 161.5 0 0 1 665.6 411.4 L660.6 267.1 Z" fill="#ffc94d"/>
+    <line x1="678.1" y1="304.0" x2="702.3" y2="376.1" stroke="#fff" stroke-opacity=".35" stroke-width="4.8" stroke-linecap="round"/>
+    <path d="M658.5 267.0 L646.2 410.9 A161.5 161.5 0 0 1 560.5 377.2 L649.5 263.5 Z" fill="#ffb02e"/>
+    <line x1="639.1" y1="303.0" x2="611.3" y2="373.8" stroke="#fff" stroke-opacity=".35" stroke-width="4.8" stroke-linecap="round"/>
+    <path d="M647.9 262.1 L546.0 364.4 A161.5 161.5 0 0 1 502.0 283.5 L643.3 253.5 Z" fill="#ffc94d"/>
+    <line x1="609.9" y1="277.2" x2="543.2" y2="313.5" stroke="#fff" stroke-opacity=".35" stroke-width="4.8" stroke-linecap="round"/>
+    <path d="M643.0 251.5 L499.1 264.4 A161.5 161.5 0 0 1 517.4 174.1 L644.9 242.0 Z" fill="#ffb02e"/>
+    <line x1="604.1" y1="238.7" x2="529.7" y2="223.6" stroke="#fff" stroke-opacity=".35" stroke-width="4.8" stroke-linecap="round"/>
+    <path d="M646.0 240.2 L527.5 157.6 A161.5 161.5 0 0 1 599.6 100.2 L653.6 234.1 Z" fill="#ffc94d"/>
+    <line x1="624.5" y1="205.4" x2="577.1" y2="146.0" stroke="#fff" stroke-opacity=".35" stroke-width="4.8" stroke-linecap="round"/>
+    <path d="M655.5 233.5 L617.9 94.1 A161.5 161.5 0 0 1 710.0 96.4 L665.3 233.7 Z" fill="#ffb02e"/>
+    <line x1="661.5" y1="193.0" x2="663.4" y2="117.0" stroke="#fff" stroke-opacity=".35" stroke-width="4.8" stroke-linecap="round"/>
+    <path d="M667.2 234.5 L728.0 103.5 A161.5 161.5 0 0 1 797.0 164.5 L674.5 240.9 Z" fill="#ffc94d"/>
+    <line x1="697.7" y1="207.3" x2="748.1" y2="150.3" stroke="#fff" stroke-opacity=".35" stroke-width="4.8" stroke-linecap="round"/>
+    <path d="M675.5 242.7 L806.2 181.5 A161.5 161.5 0 0 1 819.9 272.5 L676.9 252.4 Z" fill="#ffb02e"/>
+    <line x1="716.4" y1="241.5" x2="791.5" y2="230.2" stroke="#fff" stroke-opacity=".35" stroke-width="4.8" stroke-linecap="round"/>
+    <circle cx="660" cy="250" r="13.3" fill="#fff2cc"/>
+    <circle cx="110" cy="520" r="120" fill="#f08a12"/>
+    <circle cx="110" cy="520" r="111.6" fill="#fff2cc"/>
+    <path d="M118.5 526.6 L190.6 582.5 A102.0 102.0 0 0 1 134.8 618.9 L112.6 530.5 Z" fill="#ffb02e"/>
+    <line x1="129.7" y1="550.2" x2="155.9" y2="590.4" stroke="#fff" stroke-opacity=".35" stroke-width="3.0" stroke-linecap="round"/>
+    <path d="M111.4 530.7 L122.8 621.2 A102.0 102.0 0 0 1 57.6 607.5 L104.4 529.3 Z" fill="#ffc94d"/>
+    <line x1="102.6" y1="555.2" x2="92.7" y2="602.2" stroke="#fff" stroke-opacity=".35" stroke-width="3.0" stroke-linecap="round"/>
+    <path d="M103.4 528.5 L47.5 600.6 A102.0 102.0 0 0 1 11.1 544.8 L99.5 522.6 Z" fill="#ffb02e"/>
+    <line x1="79.8" y1="539.7" x2="39.6" y2="565.9" stroke="#fff" stroke-opacity=".35" stroke-width="3.0" stroke-linecap="round"/>
+    <path d="M99.3 521.4 L8.8 532.8 A102.0 102.0 0 0 1 22.5 467.6 L100.7 514.4 Z" fill="#ffc94d"/>
+    <line x1="74.8" y1="512.6" x2="27.8" y2="502.7" stroke="#fff" stroke-opacity=".35" stroke-width="3.0" stroke-linecap="round"/>
+    <path d="M101.5 513.4 L29.4 457.5 A102.0 102.0 0 0 1 85.2 421.1 L107.4 509.5 Z" fill="#ffb02e"/>
+    <line x1="90.3" y1="489.8" x2="64.1" y2="449.6" stroke="#fff" stroke-opacity=".35" stroke-width="3.0" stroke-linecap="round"/>
+    <path d="M108.6 509.3 L97.2 418.8 A102.0 102.0 0 0 1 162.4 432.5 L115.6 510.7 Z" fill="#ffc94d"/>
+    <line x1="117.4" y1="484.8" x2="127.3" y2="437.8" stroke="#fff" stroke-opacity=".35" stroke-width="3.0" stroke-linecap="round"/>
+    <path d="M116.6 511.5 L172.5 439.4 A102.0 102.0 0 0 1 208.9 495.2 L120.5 517.4 Z" fill="#ffb02e"/>
+    <line x1="140.2" y1="500.3" x2="180.4" y2="474.1" stroke="#fff" stroke-opacity=".35" stroke-width="3.0" stroke-linecap="round"/>
+    <path d="M120.7 518.6 L211.2 507.2 A102.0 102.0 0 0 1 197.5 572.4 L119.3 525.6 Z" fill="#ffc94d"/>
+    <line x1="145.2" y1="527.4" x2="192.2" y2="537.3" stroke="#fff" stroke-opacity=".35" stroke-width="3.0" stroke-linecap="round"/>
+    <circle cx="110" cy="520" r="8.4" fill="#fff2cc"/>
+  </g>
+  <circle cx="400" cy="620" r="300" fill="#fff" opacity=".18"/>
+
+  <!-- table -->
+  <rect y="870" width="800" height="130" fill="#d96d0a" opacity=".55"/>
+  <line x1="0" y1="870" x2="800" y2="870" stroke="#fff" stroke-opacity=".5"/>
+
+  <!-- leaves -->
+  <path d="M0 0 C36.0 -38.4 90.0 -33.6 120 0 C90.0 33.6 36.0 38.4 0 0 Z" fill="#2f8a45" transform="translate(200 868) rotate(-150)"/>
+  <path d="M0 0 C30.0 -32.0 75.0 -28.0 100 0 C75.0 28.0 30.0 32.0 0 0 Z" fill="#3aa856" transform="translate(215 870) rotate(-118)"/>
+  <path d="M0 0 C33.0 -35.2 82.5 -30.8 110 0 C82.5 30.8 33.0 35.2 0 0 Z" fill="#2f8a45" transform="translate(600 868) rotate(-35)"/>
+
+  <!-- bottle -->
+  <ellipse cx="400" cy="874" rx="170" ry="16" fill="#8a3a00" opacity=".5" filter="url(#blur)"/>
+  <g>
+    <path d="M391.0 586 Q293.4 396.4 192.1 206.7" fill="none" stroke="#f6ead2" stroke-width="4.6" stroke-linecap="round"/>
+    <path d="M391.0 586 Q293.4 396.4 192.1 206.7" fill="none" stroke="#ffffff" stroke-width="1.3" stroke-linecap="round" transform="translate(-0.9 0)"/>
+    <path d="M392.5 586 Q311.4 385.7 221.7 185.4" fill="none" stroke="#f6ead2" stroke-width="4.6" stroke-linecap="round"/>
+    <path d="M392.5 586 Q311.4 385.7 221.7 185.4" fill="none" stroke="#ffffff" stroke-width="1.3" stroke-linecap="round" transform="translate(-0.9 0)"/>
+    <path d="M394.0 586 Q328.1 396.7 276.0 207.4" fill="none" stroke="#f6ead2" stroke-width="4.4" stroke-linecap="round"/>
+    <path d="M394.0 586 Q328.1 396.7 276.0 207.4" fill="none" stroke="#ffffff" stroke-width="1.2" stroke-linecap="round" transform="translate(-0.9 0)"/>
+    <path d="M395.5 586 Q357.7 398.2 311.7 210.4" fill="none" stroke="#f6ead2" stroke-width="4.2" stroke-linecap="round"/>
+    <path d="M395.5 586 Q357.7 398.2 311.7 210.4" fill="none" stroke="#ffffff" stroke-width="1.2" stroke-linecap="round" transform="translate(-0.8 0)"/>
+    <path d="M397.0 586 Q370.7 397.4 330.5 208.9" fill="none" stroke="#f6ead2" stroke-width="4.9" stroke-linecap="round"/>
+    <path d="M397.0 586 Q370.7 397.4 330.5 208.9" fill="none" stroke="#ffffff" stroke-width="1.4" stroke-linecap="round" transform="translate(-1.0 0)"/>
+    <path d="M398.5 586 Q382.9 374.6 380.4 163.3" fill="none" stroke="#f6ead2" stroke-width="4.4" stroke-linecap="round"/>
+    <path d="M398.5 586 Q382.9 374.6 380.4 163.3" fill="none" stroke="#ffffff" stroke-width="1.2" stroke-linecap="round" transform="translate(-0.9 0)"/>
+    <path d="M400.0 586 Q406.3 391.9 399.9 197.9" fill="none" stroke="#f6ead2" stroke-width="4.4" stroke-linecap="round"/>
+    <path d="M400.0 586 Q406.3 391.9 399.9 197.9" fill="none" stroke="#ffffff" stroke-width="1.2" stroke-linecap="round" transform="translate(-0.9 0)"/>
+    <path d="M401.5 586 Q406.2 367.6 421.4 149.2" fill="none" stroke="#f6ead2" stroke-width="5.2" stroke-linecap="round"/>
+    <path d="M401.5 586 Q406.2 367.6 421.4 149.2" fill="none" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" transform="translate(-1.0 0)"/>
+    <path d="M403.0 586 Q431.5 378.9 464.4 171.9" fill="none" stroke="#f6ead2" stroke-width="4.6" stroke-linecap="round"/>
+    <path d="M403.0 586 Q431.5 378.9 464.4 171.9" fill="none" stroke="#ffffff" stroke-width="1.3" stroke-linecap="round" transform="translate(-0.9 0)"/>
+    <path d="M404.5 586 Q447.5 398.5 480.3 211.0" fill="none" stroke="#f6ead2" stroke-width="4.2" stroke-linecap="round"/>
+    <path d="M404.5 586 Q447.5 398.5 480.3 211.0" fill="none" stroke="#ffffff" stroke-width="1.2" stroke-linecap="round" transform="translate(-0.8 0)"/>
+    <path d="M406.0 586 Q475.9 399.2 532.7 212.3" fill="none" stroke="#f6ead2" stroke-width="5.1" stroke-linecap="round"/>
+    <path d="M406.0 586 Q475.9 399.2 532.7 212.3" fill="none" stroke="#ffffff" stroke-width="1.4" stroke-linecap="round" transform="translate(-1.0 0)"/>
+    <path d="M407.5 586 Q493.1 386.4 576.4 186.9" fill="none" stroke="#f6ead2" stroke-width="4.9" stroke-linecap="round"/>
+    <path d="M407.5 586 Q493.1 386.4 576.4 186.9" fill="none" stroke="#ffffff" stroke-width="1.4" stroke-linecap="round" transform="translate(-1.0 0)"/>
+    <path d="M409.0 586 Q498.0 397.4 577.9 208.7" fill="none" stroke="#f6ead2" stroke-width="4.2" stroke-linecap="round"/>
+    <path d="M409.0 586 Q498.0 397.4 577.9 208.7" fill="none" stroke="#ffffff" stroke-width="1.2" stroke-linecap="round" transform="translate(-0.8 0)"/>
+  </g>
+  <rect x="372" y="570" width="56" height="44" fill="url(#glass)"/>
+  <rect x="280" y="600" width="240" height="268" rx="24" fill="url(#glass)"/>
+  <rect x="294" y="662" width="212" height="194" rx="14" fill="url(#juice)"/>
+  <rect x="280" y="600" width="240" height="268" rx="24" fill="none" stroke="#d98a10" stroke-opacity=".55" stroke-width="3"/>
+  <rect x="280" y="830" width="240" height="38" rx="14" fill="#fff" opacity=".35"/>
+  <path d="M302 632 V820" stroke="#fff" stroke-opacity=".8" stroke-width="10" stroke-linecap="round"/>
+  <path d="M498 640 V740" stroke="#fff" stroke-opacity=".35" stroke-width="5" stroke-linecap="round"/>
+  <!-- cap -->
+  <rect x="366" y="552" width="68" height="28" rx="7" fill="#ffffff"/>
+  <rect x="366" y="570" width="68" height="6" rx="3" fill="#e7e1d3"/>
+  <!-- label -->
+  <rect x="318" y="650" width="164" height="176" rx="14" fill="#fffaf0"/>
+  <g>
+    <circle cx="400" cy="724" r="40" fill="#f08a12"/>
+    <circle cx="400" cy="724" r="37.2" fill="#fff2cc"/>
+    <path d="M403.4 725.3 L431.8 736.0 A34.0 34.0 0 0 1 417.6 753.1 L401.9 727.1 Z" fill="#ffb02e"/>
+    <line x1="409.2" y1="731.7" x2="421.5" y2="741.9" stroke="#fff" stroke-opacity=".35" stroke-width="1.2" stroke-linecap="round"/>
+    <path d="M401.5 727.3 L414.0 755.0 A34.0 34.0 0 0 1 391.9 757.0 L399.1 727.5 Z" fill="#ffc94d"/>
+    <line x1="401.1" y1="735.9" x2="402.6" y2="751.9" stroke="#fff" stroke-opacity=".35" stroke-width="1.2" stroke-linecap="round"/>
+    <path d="M398.7 727.4 L388.0 755.8 A34.0 34.0 0 0 1 370.9 741.6 L396.9 725.9 Z" fill="#ffb02e"/>
+    <line x1="392.3" y1="733.2" x2="382.1" y2="745.5" stroke="#fff" stroke-opacity=".35" stroke-width="1.2" stroke-linecap="round"/>
+    <path d="M396.7 725.5 L369.0 738.0 A34.0 34.0 0 0 1 367.0 715.9 L396.5 723.1 Z" fill="#ffc94d"/>
+    <line x1="388.1" y1="725.1" x2="372.1" y2="726.6" stroke="#fff" stroke-opacity=".35" stroke-width="1.2" stroke-linecap="round"/>
+    <path d="M396.6 722.7 L368.2 712.0 A34.0 34.0 0 0 1 382.4 694.9 L398.1 720.9 Z" fill="#ffb02e"/>
+    <line x1="390.8" y1="716.3" x2="378.5" y2="706.1" stroke="#fff" stroke-opacity=".35" stroke-width="1.2" stroke-linecap="round"/>
+    <path d="M398.5 720.7 L386.0 693.0 A34.0 34.0 0 0 1 408.1 691.0 L400.9 720.5 Z" fill="#ffc94d"/>
+    <line x1="398.9" y1="712.1" x2="397.4" y2="696.1" stroke="#fff" stroke-opacity=".35" stroke-width="1.2" stroke-linecap="round"/>
+    <path d="M401.3 720.6 L412.0 692.2 A34.0 34.0 0 0 1 429.1 706.4 L403.1 722.1 Z" fill="#ffb02e"/>
+    <line x1="407.7" y1="714.8" x2="417.9" y2="702.5" stroke="#fff" stroke-opacity=".35" stroke-width="1.2" stroke-linecap="round"/>
+    <path d="M403.3 722.5 L431.0 710.0 A34.0 34.0 0 0 1 433.0 732.1 L403.5 724.9 Z" fill="#ffc94d"/>
+    <line x1="411.9" y1="722.9" x2="427.9" y2="721.4" stroke="#fff" stroke-opacity=".35" stroke-width="1.2" stroke-linecap="round"/>
+    <circle cx="400" cy="724" r="2.8" fill="#fff2cc"/>
+  </g>
+  <text x="400" y="796" text-anchor="middle" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="19" font-weight="bold" letter-spacing="3.5" fill="#d96d0a">CITRUS</text>
+  <text x="400" y="814" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" font-style="italic" letter-spacing="6" fill="#2f8a45">Bloom</text>
+
+  <!-- props -->
+  <ellipse cx="655" cy="872" rx="80" ry="10" fill="#8a3a00" opacity=".4" filter="url(#blur)"/>
+  <g>
+    <circle cx="655" cy="800" r="72" fill="#f08a12"/>
+    <circle cx="655" cy="800" r="67.0" fill="#fff2cc"/>
+    <path d="M661.4 801.0 L715.4 809.8 A61.2 61.2 0 0 1 700.3 841.2 L659.8 804.4 Z" fill="#ffb02e"/>
+    <line x1="674.5" y1="809.4" x2="700.4" y2="821.9" stroke="#fff" stroke-opacity=".35" stroke-width="1.8" stroke-linecap="round"/>
+    <path d="M659.2 804.9 L695.0 846.3 A61.2 61.2 0 0 1 663.2 860.6 L655.9 806.4 Z" fill="#ffc94d"/>
+    <line x1="663.9" y1="819.7" x2="675.7" y2="845.9" stroke="#fff" stroke-opacity=".35" stroke-width="1.8" stroke-linecap="round"/>
+    <path d="M655.1 806.5 L655.9 861.2 A61.2 61.2 0 0 1 622.3 851.7 L651.5 805.5 Z" fill="#ffb02e"/>
+    <line x1="649.1" y1="820.8" x2="641.3" y2="848.5" stroke="#fff" stroke-opacity=".35" stroke-width="1.8" stroke-linecap="round"/>
+    <path d="M650.9 805.0 L616.3 847.4 A61.2 61.2 0 0 1 596.7 818.6 L648.8 802.0 Z" fill="#ffc94d"/>
+    <line x1="637.1" y1="812.2" x2="613.3" y2="828.4" stroke="#fff" stroke-opacity=".35" stroke-width="1.8" stroke-linecap="round"/>
+    <path d="M648.6 801.2 L594.9 811.5 A61.2 61.2 0 0 1 598.4 776.8 L649.0 797.5 Z" fill="#ffb02e"/>
+    <line x1="633.5" y1="797.8" x2="604.9" y2="795.0" stroke="#fff" stroke-opacity=".35" stroke-width="1.8" stroke-linecap="round"/>
+    <path d="M649.3 796.8 L601.6 770.2 A61.2 61.2 0 0 1 626.5 745.8 L652.0 794.3 Z" fill="#ffc94d"/>
+    <line x1="639.9" y1="784.5" x2="619.8" y2="763.9" stroke="#fff" stroke-opacity=".35" stroke-width="1.8" stroke-linecap="round"/>
+    <path d="M652.7 793.9 L633.2 742.8 A61.2 61.2 0 0 1 668.0 740.2 L656.4 793.7 Z" fill="#ffb02e"/>
+    <line x1="653.4" y1="778.5" x2="651.2" y2="749.7" stroke="#fff" stroke-opacity=".35" stroke-width="1.8" stroke-linecap="round"/>
+    <path d="M657.1 793.9 L675.1 742.2 A61.2 61.2 0 0 1 703.4 762.6 L660.1 796.0 Z" fill="#ffc94d"/>
+    <line x1="667.6" y1="782.5" x2="684.4" y2="759.1" stroke="#fff" stroke-opacity=".35" stroke-width="1.8" stroke-linecap="round"/>
+    <path d="M660.6 796.7 L707.6 768.6 A61.2 61.2 0 0 1 716.2 802.4 L661.5 800.3 Z" fill="#ffb02e"/>
+    <line x1="675.9" y1="794.7" x2="703.8" y2="787.6" stroke="#fff" stroke-opacity=".35" stroke-width="1.8" stroke-linecap="round"/>
+    <circle cx="655" cy="800" r="5.0" fill="#fff2cc"/>
+  </g>
+  <g>
+    <circle cx="560" cy="836" r="36" fill="#f0a216"/>
+    <circle cx="560" cy="836" r="33.5" fill="#fff2cc"/>
+    <path d="M562.3 838.2 L582.2 857.1 A30.6 30.6 0 0 1 564.4 866.3 L560.5 839.2 Z" fill="#ffd24d"/>
+    <line x1="565.0" y1="845.6" x2="571.6" y2="858.4" stroke="#fff" stroke-opacity=".35" stroke-width="1.2" stroke-linecap="round"/>
+    <path d="M560.1 839.2 L560.8 866.6 A30.6 30.6 0 0 1 541.7 860.5 L558.1 838.6 Z" fill="#ffe07a"/>
+    <line x1="556.7" y1="846.3" x2="552.4" y2="860.0" stroke="#fff" stroke-opacity=".35" stroke-width="1.2" stroke-linecap="round"/>
+    <path d="M557.8 838.3 L538.9 858.2 A30.6 30.6 0 0 1 529.7 840.4 L556.8 836.5 Z" fill="#ffd24d"/>
+    <line x1="550.4" y1="841.0" x2="537.6" y2="847.6" stroke="#fff" stroke-opacity=".35" stroke-width="1.2" stroke-linecap="round"/>
+    <path d="M556.8 836.1 L529.4 836.8 A30.6 30.6 0 0 1 535.5 817.7 L557.4 834.1 Z" fill="#ffe07a"/>
+    <line x1="549.7" y1="832.7" x2="536.0" y2="828.4" stroke="#fff" stroke-opacity=".35" stroke-width="1.2" stroke-linecap="round"/>
+    <path d="M557.7 833.8 L537.8 814.9 A30.6 30.6 0 0 1 555.6 805.7 L559.5 832.8 Z" fill="#ffd24d"/>
+    <line x1="555.0" y1="826.4" x2="548.4" y2="813.6" stroke="#fff" stroke-opacity=".35" stroke-width="1.2" stroke-linecap="round"/>
+    <path d="M559.9 832.8 L559.2 805.4 A30.6 30.6 0 0 1 578.3 811.5 L561.9 833.4 Z" fill="#ffe07a"/>
+    <line x1="563.3" y1="825.7" x2="567.6" y2="812.0" stroke="#fff" stroke-opacity=".35" stroke-width="1.2" stroke-linecap="round"/>
+    <path d="M562.2 833.7 L581.1 813.8 A30.6 30.6 0 0 1 590.3 831.6 L563.2 835.5 Z" fill="#ffd24d"/>
+    <line x1="569.6" y1="831.0" x2="582.4" y2="824.4" stroke="#fff" stroke-opacity=".35" stroke-width="1.2" stroke-linecap="round"/>
+    <path d="M563.2 835.9 L590.6 835.2 A30.6 30.6 0 0 1 584.5 854.3 L562.6 837.9 Z" fill="#ffe07a"/>
+    <line x1="570.3" y1="839.3" x2="584.0" y2="843.6" stroke="#fff" stroke-opacity=".35" stroke-width="1.2" stroke-linecap="round"/>
+    <circle cx="560" cy="836" r="2.5" fill="#fff2cc"/>
+  </g>
+
+  <text x="400" y="944" text-anchor="middle" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="52" font-weight="900" letter-spacing="10" fill="#fff">CITRUS BLOOM</text>
+  <text x="400" y="976" text-anchor="middle" font-family="Tahoma, Arial, sans-serif" font-size="20" fill="#fff3d6">فواحة عطر برائحة الحمضيات</text>
+</svg>

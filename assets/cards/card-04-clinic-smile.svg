@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" width="1200" height="700" role="img" aria-label="كارت بيزنس عيادة أسنان - عيادة ابتسامة">
+  <defs>
+    <filter id="sh" x="-20%" y="-20%" width="140%" height="160%"><feGaussianBlur stdDeviation="16"/></filter>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f6dc93"/>
+      <stop offset="1" stop-color="#b98a2e"/>
+    </linearGradient>
+    <linearGradient id="green" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#14625a"/>
+      <stop offset="1" stop-color="#0b3a35"/>
+    </linearGradient>
+    <pattern id="star" width="60" height="60" patternUnits="userSpaceOnUse">
+      <g fill="none" stroke="#f6dc93" stroke-opacity=".16" stroke-width="1">
+        <rect x="10" y="10" width="40" height="40"/>
+        <rect x="10" y="10" width="40" height="40" transform="rotate(45 30 30)"/>
+        <circle cx="30" cy="30" r="8"/>
+      </g>
+    </pattern>
+    <pattern id="starDark" width="60" height="60" patternUnits="userSpaceOnUse">
+      <g fill="none" stroke="#f6dc93" stroke-opacity=".28" stroke-width="1">
+        <rect x="10" y="10" width="40" height="40"/>
+        <rect x="10" y="10" width="40" height="40" transform="rotate(45 30 30)"/>
+        <circle cx="30" cy="30" r="8"/>
+      </g>
+    </pattern>
+    <clipPath id="clipB"><rect width="520" height="300" rx="6"/></clipPath>
+    <!-- tooth icon -->
+    <g id="tooth">
+      <path d="M0 -26 C12 -36 30 -30 31 -12 C32 4 25 10 23 26 C21 40 14 40 11 28 C8 16 -8 16 -11 28 C-14 40 -21 40 -23 26 C-25 10 -32 4 -31 -12 C-30 -30 -12 -36 0 -26 Z"/>
+    </g>
+  </defs>
+
+  <rect width="1200" height="700" fill="#dfe9e5"/>
+  <circle cx="1100" cy="620" r="230" fill="#0f4c45" opacity=".08"/>
+  <circle cx="100" cy="80" r="190" fill="#b98a2e" opacity=".1"/>
+
+  <!-- FRONT (green) -->
+  <rect x="80" y="88" width="520" height="300" rx="6" fill="#06211e" opacity=".4" filter="url(#sh)"/>
+  <g transform="translate(70 60)">
+    <rect width="520" height="300" rx="6" fill="url(#green)"/>
+    <rect width="520" height="300" rx="6" fill="url(#star)"/>
+    <rect x="14" y="14" width="492" height="272" fill="none" stroke="url(#gold)" stroke-width="1.2"/>
+    <rect x="21" y="21" width="478" height="258" fill="none" stroke="url(#gold)" stroke-width=".5" opacity=".6"/>
+    <circle cx="260" cy="92" r="46" fill="#0b3a35" stroke="url(#gold)" stroke-width="2"/>
+    <circle cx="260" cy="92" r="39" fill="none" stroke="url(#gold)" stroke-width=".7" opacity=".7"/>
+    <use href="#tooth" x="260" y="92" fill="url(#gold)" transform="translate(0 0)"/>
+    <text x="260" y="188" text-anchor="middle" font-family="Tahoma, Arial, sans-serif" font-size="44" font-weight="bold" fill="#fbf4e0">عيادة ابتسامة</text>
+    <text x="260" y="224" text-anchor="middle" font-family="Tahoma, Arial, sans-serif" font-size="17" fill="url(#gold)">للأسنان والتجميل</text>
+    <line x1="200" y1="246" x2="240" y2="246" stroke="url(#gold)"/>
+    <rect x="256" y="242" width="8" height="8" transform="rotate(45 260 246)" fill="url(#gold)"/>
+    <line x1="280" y1="246" x2="320" y2="246" stroke="url(#gold)"/>
+  </g>
+
+  <!-- BACK (cream) -->
+  <rect x="640" y="366" width="520" height="300" rx="6" fill="#06211e" opacity=".35" filter="url(#sh)"/>
+  <g transform="translate(610 340)">
+    <rect width="520" height="300" rx="6" fill="#f8f2e3"/>
+    <g clip-path="url(#clipB)">
+      <rect width="112" height="300" fill="url(#green)"/>
+      <rect width="112" height="300" fill="url(#starDark)"/>
+      <rect x="112" width="3" height="300" fill="url(#gold)"/>
+    </g>
+    <circle cx="56" cy="150" r="30" fill="#0b3a35" stroke="url(#gold)" stroke-width="1.6"/>
+    <use href="#tooth" x="56" y="150" fill="url(#gold)" transform="translate(0 0)"/>
+
+    <g font-family="Tahoma, Arial, sans-serif" text-anchor="end">
+      <text x="486" y="74" font-size="30" font-weight="bold" fill="#0f4c45">د. سامي منصور</text>
+      <text x="486" y="102" font-size="14" fill="#a47a22">استشاري طب وجراحة الفم والأسنان</text>
+      <line x1="406" y1="122" x2="486" y2="122" stroke="url(#gold)" stroke-width="1.5"/>
+      <text x="486" y="160" font-size="15" fill="#2b4a46" direction="ltr" unicode-bidi="plaintext">0100 000 0000</text>
+      <text x="486" y="188" font-size="14" fill="#2b4a46">القاهرة - مدينة نصر - شارع مصطفى النحاس</text>
+      <text x="486" y="216" font-size="14" fill="#2b4a46">السبت إلى الخميس: ٤ م - ١٠ م</text>
+      <text x="486" y="258" font-size="12" fill="#6b7f7b" letter-spacing="1">www.smileclinic.example</text>
+    </g>
+  </g>
+</svg>
